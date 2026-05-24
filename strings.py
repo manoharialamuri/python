@@ -38,10 +38,20 @@ print(two_chars)
 alternate_chars = sample_str[::2] # start: 0, end: len(str)
 print(alternate_chars)
 
+#Even Numbers
+sample_num = "1, 2, 3, 4, 5, 6, 7, 8, 9"
+even_chars = sample_num[1::2] # start: 0, end: len(str)
+print(even_chars)
+
+#odd Num
+odd_num = "1, 2, 3, 4, 5, 6, 7, 8, 9"
+odd_chars = sample_num[0::2] # start: 0, end: len(str)
+print(odd_chars)
+
 # Reverse a string interview question
 reverse_chars = sample_str[::-1] # start: -1, end: -1-len(str), step: -1
-print(reverse_chars)
+#print(reverse_chars)
 
 sample_str = "Welcome to python session"
-sample_str[2] = "a" # Throws an error: 'str' object does not support item assignment
+#sample_str[2] = "a" # Throws an error: 'str' object does not support item assignment
 # The above error indicates that its an immutable datatype
